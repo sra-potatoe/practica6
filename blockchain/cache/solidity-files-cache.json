@@ -1,0 +1,40 @@
+{
+  "_format": "hh-sol-cache-2",
+  "files": {
+    "C:\\Users\\HONOR\\Pictures\\practica6-blockchain\\practica6\\blockchain\\contracts\\Certificados.sol": {
+      "lastModificationDate": 1780978233844,
+      "contentHash": "3fbb3a9c8b7fddadd0b4ef851e9e3e57",
+      "sourceName": "contracts/Certificados.sol",
+      "solcConfig": {
+        "version": "0.8.19",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.19"
+      ],
+      "artifacts": [
+        "Certificados"
+      ]
+    }
+  }
+}
